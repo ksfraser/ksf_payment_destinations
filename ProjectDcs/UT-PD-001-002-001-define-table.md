@@ -1,5 +1,7 @@
 # UT-PD-001-002-001 — Define Table
 
+@BABOK Related: UT-PD-001-002-001, UC-PD-002, BR-PD-001, FR-PD-001-002
+
 ## Unit Test: Table Definition via table_interface
 
 **Status:** Active  
@@ -45,3 +47,9 @@
 4. `payment_term_name` and `bank_account_name` are `varchar(DESCRIPTION_LENGTH)`.
 5. All fields have `null => 'NOT NULL'`.
 6. All fields have `readwrite => 'readwrite'`.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-001-002
+**Tests:** _none_

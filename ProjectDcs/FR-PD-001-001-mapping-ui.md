@@ -40,3 +40,8 @@ Provide an admin UI tab ("Setup Payment Destination Mapping") that displays exis
 3. Admin can delete a mapping via the delete button.
 4. Combo boxes only show active (non-inactive) bank accounts and payment terms.
 5. After add/delete, the mapping table reflects the change.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-001-configure-destinations.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Tests:** UAT-PD-001, UAT-PD-004

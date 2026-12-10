@@ -1,5 +1,7 @@
 # UT-PD-001-003-001 — Payment Redirect
 
+@BABOK Related: UT-PD-001-003-001, UC-PD-003, BR-PD-001, BR-PD-002, FR-PD-001-003
+
 ## Unit Test: db_prewrite Hook Payment Redirect
 
 **Status:** Active  
@@ -69,3 +71,9 @@
 
 ### Assertions
 1. Error is displayed to the user.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Requirements covered:** BR-PD-001, BR-PD-002, FR-PD-001-003
+**Tests:** _none_

@@ -1,5 +1,7 @@
 # UAT-PD-002 — Invoice GL Posting
 
+@BABOK Related: UAT-PD-002, UC-PD-002, UC-PD-003, BR-PD-001, BR-PD-002, BR-PD-003, FR-PD-001-003, FR-PD-002-002, FR-PD-002-003
+
 ## User Acceptance Test: Invoice Payment Routing via GL
 
 **Status:** Active
@@ -345,3 +347,9 @@ WHERE trans_no = (SELECT MAX(trans_no) FROM `{TB_PREF}debtor_trans` WHERE type =
 - Deleting mapping has no retroactive effect
 
 **Results:** [ ] Pass  [ ] Fail  [ ] Blocked
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Requirements covered:** BR-PD-001, BR-PD-002, BR-PD-003, FR-PD-001-003, FR-PD-002-002, FR-PD-002-003
+**Tests:** _none_

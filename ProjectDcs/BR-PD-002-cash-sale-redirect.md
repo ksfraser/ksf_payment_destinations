@@ -26,3 +26,8 @@ FA only generates payment records for cash sales at invoice time. Non-cash payme
 - Affects only the in-memory cart object during `db_prewrite`.
 - The original `payment_terms` configuration in the database is not modified.
 - The redirect is session-scoped; it does not persist beyond the current transaction.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-002, UT-PD-001-003-001

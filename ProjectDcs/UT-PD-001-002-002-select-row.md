@@ -1,5 +1,7 @@
 # UT-PD-001-002-002 — Select Row
 
+@BABOK Related: UT-PD-001-002-002, UC-PD-002, BR-PD-001, FR-PD-001-002
+
 ## Unit Test: Select Row by Primary Key
 
 **Status:** Active  
@@ -46,3 +48,9 @@
 
 ### Assertions
 1. Exception message equals `"Payment Term not set"`.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-001-002
+**Tests:** _none_

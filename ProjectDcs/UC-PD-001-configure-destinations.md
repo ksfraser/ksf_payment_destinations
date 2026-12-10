@@ -1,5 +1,7 @@
 # UC-PD-001 — Configure Destinations
 
+@BABOK Related: UC-PD-001, BR-PD-001, FR-PD-001-001
+
 ## Use Case: Admin Configures Module Settings
 
 **Status:** Active  
@@ -28,3 +30,10 @@
 1. Configuration tab is accessible from the module's main screen.
 2. Debug setting is persisted in FA preferences.
 3. Changes take effect without requiring module re-install.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/BR-PD-001-payment-routing.md`
+**Children:** _none_
+**Requirements covered:** FR-PD-001-001
+**Tests:** UAT-PD-004

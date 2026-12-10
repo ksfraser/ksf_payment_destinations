@@ -37,3 +37,8 @@ The `db_prewrite` hook on `hooks_ksf_payment_destinations` intercepts sales invo
 3. Non-cash mapped payments generate a payment record at invoice time (cash_sale flag set).
 4. Only `ST_SALESINVOICE` transactions are affected.
 5. Other transaction types (`ST_SALESORDER`, `ST_CUSTDELIVERY`, etc.) pass through unmodified.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-002, UT-PD-001-003-001

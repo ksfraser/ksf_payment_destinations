@@ -1,5 +1,7 @@
 # UAT-PD-001 — Admin Add Mapping
 
+@BABOK Related: UAT-PD-001, UC-PD-002, BR-PD-001, FR-PD-001-001, FR-PD-002-001
+
 ## User Acceptance Test: End-to-End Mapping Creation
 
 **Status:** Active
@@ -148,3 +150,9 @@ Expected: account 3 has non-zero total, account 1 has zero.
 **Expected Result:** Per known bug — row is deleted but table does not refresh automatically. Tab switch required to see removal.
 
 **Results:** [ ] Bug confirmed (no refresh)  [ ] Bug fixed (table auto-refreshes)  [ ] Blocked
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-001-001, FR-PD-002-001
+**Tests:** _none_

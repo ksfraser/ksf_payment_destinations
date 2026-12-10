@@ -26,3 +26,8 @@ When an admin submits the "Map the accounts" form, the controller calls `model->
 2. The record is persisted to `{TB_PREF}ksf_payment_destinations`.
 3. Duplicate `payment_term` values are rejected (PK constraint).
 4. If the bank account or payment term does not exist, the parent method throws an exception.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Tests:** UAT-PD-001, UT-PD-001-001-001, UT-PD-002-001-002

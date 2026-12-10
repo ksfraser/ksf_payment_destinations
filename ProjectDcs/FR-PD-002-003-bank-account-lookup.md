@@ -28,3 +28,8 @@ Given a currently-set `payment_term`, query the mapping table to retrieve the co
 
 - The current SQL has a minor bug: missing space before `WHERE` (`...tablename] . "WHERE ...`). Should be `...tablename] . " WHERE ..."`.
 - Consider using parameterized queries in the PSR-4 refactor to prevent SQL injection.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-002

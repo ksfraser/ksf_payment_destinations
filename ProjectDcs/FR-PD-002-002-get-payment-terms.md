@@ -22,3 +22,8 @@ Provide a method to retrieve all active payment terms from FrontAccounting's `pa
 1. Only active payment terms are returned (`$show_inactive = false`).
 2. Returns an array of associative arrays, one per payment term.
 3. Returns an empty array if no active terms exist.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-002, UT-PD-002-001-001

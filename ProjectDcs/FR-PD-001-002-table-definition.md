@@ -36,3 +36,8 @@ $this->table_interface->fields_array[] = array(/* ... */);
 ```
 
 Creation happens in `model->create_table()` called from `controller->install()`.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Tests:** UT-PD-001-002-001, UT-PD-001-002-002

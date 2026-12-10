@@ -41,3 +41,8 @@ Square-Invoice transactions require API-level interaction (handshake, payment pr
 - If ksf_FA_Square is not installed, Square-Invoice terms are handled by FA's default behavior.
 - If this module's `db_prewrite` finds no mapping for any term, it returns `true` without error.
 - Database errors are caught and display an error notification; the hook returns `true` to avoid blocking the transaction.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-002

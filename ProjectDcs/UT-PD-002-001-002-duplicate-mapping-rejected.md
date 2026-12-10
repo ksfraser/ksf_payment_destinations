@@ -1,5 +1,7 @@
 # UT-PD-002-001-002 — Duplicate Mapping Rejection
 
+@BABOK Related: UT-PD-002-001-002, UC-PD-002, BR-PD-001, FR-PD-002-001
+
 ## Unit Test: Duplicate payment_term Primary Key is Rejected
 
 **Status:** Active
@@ -45,3 +47,9 @@ $repo->insert(['payment_term' => 5, 'bank_account' => 99]);
 
 ### Assertions
 1. Only one row exists for `payment_term = 5` after both inserts.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-002-001
+**Tests:** _none_

@@ -1,5 +1,7 @@
 # UT-PD-001-001-001 — Add Mapping
 
+@BABOK Related: UT-PD-001-001-001, UC-PD-002, BR-PD-001, FR-PD-002-001
+
 ## Unit Test: Insert Payment Destination Mapping
 
 **Status:** Active  
@@ -48,3 +50,9 @@
 
 ### Assertions
 1. Exception is thrown before `parent::insert_data` is called.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-002-001
+**Tests:** _none_

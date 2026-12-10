@@ -42,3 +42,8 @@ The business tracks cash flow across multiple credit card processors and payment
 
 - If `payment_term` is not set on the model when `getBankAccountFromTerm()` is called, throw `Exception("Payment Term not set")`.
 - If no mapping row is found for the term, the exception with code `KSF_FIELD_NOT_SET` is caught and the hook returns `true` without modifying the cart.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-001-configure-destinations.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`, `ksf_payment_destinations/ProjectDcs/UC-PD-003-invoice-payment-routing.md`
+**Tests:** UAT-PD-001, UAT-PD-002, UAT-PD-004, UT-PD-001-001-001, UT-PD-001-002-001, UT-PD-001-002-002, UT-PD-001-003-001, UT-PD-002-001-001, UT-PD-002-001-002

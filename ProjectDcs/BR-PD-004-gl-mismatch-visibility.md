@@ -36,3 +36,8 @@ PaymentDestinations routes GL postings based on payment terms. Importing modules
 - If ISU is not installed, this rule is not applicable.
 - If the matched FA transaction has no routed GL (unmapped term), no mismatch check is performed.
 - If the importing module has no GL config, no mismatch check is performed.
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-004-gl-mismatch-advisory.md`
+**Tests:** UAT-PD-003

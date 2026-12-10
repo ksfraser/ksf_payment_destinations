@@ -1,5 +1,7 @@
 # UT-PD-002-001-001 — Get Payment Terms
 
+@BABOK Related: UT-PD-002-001-001, UC-PD-002, BR-PD-001, FR-PD-002-002
+
 ## Unit Test: Retrieve Payment Terms List
 
 **Status:** Active  
@@ -33,3 +35,9 @@
 ### Assertions
 1. Return value is an array.
 2. Array count equals 0.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/UC-PD-002-add-payment-mapping.md`
+**Requirements covered:** BR-PD-001, FR-PD-002-002
+**Tests:** _none_

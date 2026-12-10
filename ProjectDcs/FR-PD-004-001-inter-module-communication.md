@@ -26,3 +26,8 @@ These methods allow any FA module to query this module without requiring Compose
 - Other modules call `hook_invoke_all('respondToCapabilityRequest', $data, ['request' => 'capabilities|constants|has:payment_redirect'])`
 - No Composer autoload required for inter-module queries
 - Both mechanisms (capability methods + PSR-4 DI) coexist independently
+
+## Relationships
+
+**Use Cases:** `ksf_payment_destinations/ProjectDcs/UC-PD-004-gl-mismatch-advisory.md`
+**Tests:** UAT-PD-003

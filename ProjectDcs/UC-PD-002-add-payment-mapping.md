@@ -1,5 +1,7 @@
 # UC-PD-002 — Add Payment Mapping
 
+@BABOK Related: UC-PD-002, BR-PD-001, FR-PD-001-001, FR-PD-001-002, FR-PD-002-001, FR-PD-002-002, FR-PD-002-003
+
 ## Use Case: Admin Adds a Payment-to-Bank Mapping
 
 **Status:** Active  
@@ -39,3 +41,10 @@
 
 - The new mapping is active.
 - Future direct invoices using this payment term will be routed to the mapped bank account.
+
+## Relationships
+
+**Parent:** `ksf_payment_destinations/ProjectDcs/BR-PD-001-payment-routing.md`
+**Children:** _none_
+**Requirements covered:** FR-PD-001-001, FR-PD-001-002, FR-PD-002-001, FR-PD-002-002, FR-PD-002-003
+**Tests:** UAT-PD-001, UAT-PD-002, UT-PD-001-001-001, UT-PD-001-002-001, UT-PD-001-002-002, UT-PD-002-001-001, UT-PD-002-001-002
